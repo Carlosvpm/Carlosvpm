@@ -1,6 +1,6 @@
 {
  "user": "Carlosvpm",
- "fetched": "2026-12-06",
+ "fetched": "2026-12-08",
  "days": [
   {
    "date": "2025-12-07",
@@ -1815,7 +1815,7 @@
   {
    "date": "2026-12-04",
    "level": 1,
-   "count": 16
+   "count": 15
   },
   {
    "date": "2026-12-05",
@@ -1825,14 +1825,24 @@
   {
    "date": "2026-12-06",
    "level": 1,
-   "count": 10
+   "count": 11
+  },
+  {
+   "date": "2026-12-07",
+   "level": 1,
+   "count": 18
+  },
+  {
+   "date": "2026-12-08",
+   "level": 1,
+   "count": 18
   }
  ],
  "stats": {
-  "total": 5854,
-  "active_days": 288,
-  "current_streak": 64,
-  "longest_streak": 64,
+  "total": 5890,
+  "active_days": 290,
+  "current_streak": 66,
+  "longest_streak": 66,
   "best_day": {
    "date": "2026-11-13",
    "count": 147
@@ -1850,7 +1860,7 @@
    "2026-09": 446,
    "2026-10": 702,
    "2026-11": 873,
-   "2026-12": 118
+   "2026-12": 154
   }
  }
 }
